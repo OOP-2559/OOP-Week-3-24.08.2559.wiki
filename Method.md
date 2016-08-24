@@ -46,3 +46,9 @@ float Foo(double x) {...}   // จะ error ตอนคอมไพล์
 void Goo(int[] x) {...}
 void Goo(params int[] x) {...}   // จะ error ตอนคอมไพล์
 ```
+* Pass-by-value versus pass-by-reference
+```CSharp
+void Foo(int x) {...}
+void Foo(ref int x) {...}   // OK 
+void Foo(out int x) {...}   // จะ error ตอนคอมไพล์
+```
