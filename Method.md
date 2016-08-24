@@ -35,3 +35,14 @@ void Foo(float x, int y) {...}
 ```
 method ที่ชื่อ Foo ด้านบน จะมองว่าเป็นคนละ method กัน<br>เมื่อคอมไพเลอร์ทำงาน มันจะสร้าง method ที่มี signature ที่ต่างกันแลัวนำไปเก็บไว้ในรายการ overloading เพื่อที่จะเรียกใช้งานให้ถูกต้องตาม signature ที่ผู้เขียนโปรแกรมเรียกใช้
 
+###ตัวอย่างการ oveload ที่ไม่ถูกต้อง 
+*  ชนิด return ต่างกันแต่รายการ parameters เหมือนกัน 
+```CSharp
+void Foo(int x) {...}
+float Foo(double x) {...}   // จะ error ตอนคอมไพล์
+```
+*  ชนิด parameters เหมือนกัน ต่างแค่เพียง modifier ของ parameter 
+```CSharp
+void Goo(int[] x) {...}
+void Goo(params int[] x) {...}   // จะ error ตอนคอมไพล์
+```
