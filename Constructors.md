@@ -25,3 +25,9 @@ public class Wine
     }
 }
 ```
+
+##Nonpublic constructors
+- ปกติ เวลาเราสร้าง object และไม่ได้เขียน constructor ไว้ในคลาส คอมไพเลอร์จะสร้าง default constructor ให้โดยอัตโนมัติ
+- ตัวอย่างการใช้งาน
+    - ใช้เพื่อป้องกันไม่ให้มีการสร้าง default constructor โดยอัตโนมัติ
+    - ใช้เพื่อสร้าง static class member
