@@ -2,10 +2,10 @@
  
 ###การเขียนคลาสอย่างง่าย
 ```Csharp 
-class 
-{
+class           // class name
+{               // begin of class body 
 
-}
+}               // end of class body
 ```
 
 ##การปรับแต่งรายละเอียดของคลาส
