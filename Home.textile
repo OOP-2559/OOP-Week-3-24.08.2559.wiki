@@ -1,6 +1,6 @@
 Topics
 
-Class
+"class":class
 Fields
 Methods
 Object Initializers
