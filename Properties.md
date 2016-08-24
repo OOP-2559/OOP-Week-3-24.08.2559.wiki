@@ -3,6 +3,14 @@
 * แต่ถ้ามองจากภายใน มันจะทําหน้าที่เหมือนกับ method
 * properties มีการ declare เหมือน fields
 
+##Modifiers สําหรับ Properties
+ชนิดของ modifier | คีย์เวิร์ด
+----|----
+Static |static
+Access |public, internal, private
+Inheritance|new, virtual, abstract, override, sealed
+Unmanaged code |unsafe, extern
+
 ###ตัวอย่างการใช้งาน properties เปรียบเทียบกับ fields 
 ```Csharp 
 public class Stock     
