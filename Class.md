@@ -1,7 +1,7 @@
 #Class
  
 ##การปรับแต่งรายละเอียดของคลาส
-###keyword ก่อนชื่อคลาส
+### คีย์เวิร์ดก่อนชื่อคลาส
 * public
 * Internal
 * abstract
@@ -9,11 +9,13 @@
 * static
 * unsafe
 * partial
-###keyword หลังชื่อคลาส
+
+###คีย์เวิร์ดหลังชื่อคลาส
 * base class
 * interfaces
 * generic type parameters
-###ภายใน body ของคลาส (ภายในวงเล็บ { })
+
+###สิงที่อยู่ภายใน body ของคลาส (ภายในวงเล็บ { })
 * Fields
 * Methods
 * Properties
@@ -23,4 +25,3 @@
 * overloaded operators
 * nested types
 * finalizer
-
